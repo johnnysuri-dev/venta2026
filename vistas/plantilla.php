@@ -34,6 +34,8 @@ session_start();
 
   <!-- Google Font -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700,300italic,400italic,600italic">
+<!--tablas-->
+<link rel="stylesheet" href="../vistas/bower_components/datatables.net-bs/css/dataTables.bootstrap.min.css">
 
 <!-- jQuery 3 -->
 <script src="vistas/bower_components/jquery/dist/jquery.min.js"></script>
@@ -72,6 +74,15 @@ session_start();
 <script src="vistas/dist/js/pages/dashboard.js"></script>
 <!-- AdminLTE for demo purposes -->
 <script src="vistas/dist/js/demo.js"></script>
+
+<!---datatables-->
+<script src="vistas/bower_components/datatables.net/js/jquery.dataTables.js"></script>
+<script src="vistas/bower_components/datatables.net/js/jquery.dataTables.min.js"></script>
+<!---slimcroll-->
+<script src="vistas/bower_components/jquery-slimscroll/jquery.slimscroll.min.js"></script>
+<!---sweetalert2-->
+<script src="vistas/plugins/sweetalert2.1.all.js"></script>
+
 </head>
 
 <!-- ./wrapper -->
@@ -108,11 +119,10 @@ session_start();
 include "modulos/login.php";
 }
 ?>
-}
-<div class="wrapper">
 </div>
-  <script src="vistas/js/plantilla.js"></script>
-
+<script src="vistas/js/plantilla.js"></script>
+<!--referencia de usuario.js--->
+<script src="vitas/js/usuarios.js"></script>
 
 </body>
 </html>
